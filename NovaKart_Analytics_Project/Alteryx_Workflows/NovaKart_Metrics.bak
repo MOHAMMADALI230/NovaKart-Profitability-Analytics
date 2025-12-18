@@ -1,0 +1,226 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2025.1" RunE2="T">
+  <Nodes>
+    <Node ToolID="1">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="78" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File OutputFileName="" FileFormat="19" SearchSubDirs="False" RecordLimit="">C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Processed\Orders_Joined_All.yxdb</File>
+          <FormatSpecificOptions />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Orders_Joined_All.yxdb</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Order ID" size="255" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Orders$`" type="V_WString" />
+            <Field name="Order Date" size="19" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Orders$`" type="DateTime" />
+            <Field name="Ship Date" size="19" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Orders$`" type="DateTime" />
+            <Field name="Customer ID" size="255" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Orders$`" type="V_WString" />
+            <Field name="Product ID" size="255" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Orders$`" type="V_WString" />
+            <Field name="Category" size="255" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Orders$`" type="V_WString" />
+            <Field name="Sub-Category" size="255" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Orders$`" type="V_WString" />
+            <Field name="Sales" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Orders$`" type="Double" />
+            <Field name="Quantity" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Orders$`" type="Double" />
+            <Field name="Discount" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Orders$`" type="Double" />
+            <Field name="Profit" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Orders$`" type="Double" />
+            <Field name="Region" size="255" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Orders$`" type="V_WString" />
+            <Field name="Country" size="255" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Orders$`" type="V_WString" />
+            <Field name="State" size="255" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Orders$`" type="V_WString" />
+            <Field name="City" size="255" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Orders$`" type="V_WString" />
+            <Field name="Customer Name" size="255" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Customers$`" type="V_WString" />
+            <Field name="Segment" size="255" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Customers$`" type="V_WString" />
+            <Field name="Cost_Price" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Product_Cost$`" type="Double" />
+            <Field name="Returned" size="255" source="Formula: IF IsNull([Returned]) THEN &quot;No&quot; ELSE [Returned] ENDIF&#xA;" type="V_WString" />
+            <Field name="Return_Reason" size="255" source="Formula: IF IsNull([Return_Reason]) THEN &quot;N/A&quot; ELSE [Return_Reason] ENDIF&#xA;" type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="2">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="186" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Ship Mode" selected="False" />
+            <SelectField field="Sales" selected="True" rename="Revenue" />
+            <SelectField field="Right_Country" selected="False" />
+            <SelectField field="Right_City" selected="False" />
+            <SelectField field="Right_State" selected="False" />
+            <SelectField field="Right_Region" selected="False" />
+            <SelectField field="Product_ID" selected="False" />
+            <SelectField field="Right_Order ID" selected="False" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="3">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="294" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="[Cost_Price] * [Quantity] " field="COGS" size="8" type="Double" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[COGS = [Cost_Price] * [Quantity] 
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="4">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="390" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="[Revenue] - [COGS]" field="Margin" size="8" type="Double" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[Margin = [Revenue] - [COGS]
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="5">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="498" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="IIF([Revenue] = 0, 0, [Margin] / [Revenue])&#xA;" field="Margin_pct" size="8" type="Double" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[Margin_pct = IIF([Revenue] = 0, 0, [Margin] / [Revenue])
+
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="6">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="594" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="IIF([Returned] = &quot;Yes&quot;, 1, 0)&#xA;" field="Return_flag" size="2" type="Int16" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[Return_flag = IIF([Returned] = "Yes", 1, 0)
+
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="1" Connection="Output" />
+      <Destination ToolID="2" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="2" Connection="Output" />
+      <Destination ToolID="3" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="3" Connection="Output" />
+      <Destination ToolID="4" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="4" Connection="Output" />
+      <Destination ToolID="5" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="5" Connection="Output" />
+      <Destination ToolID="6" Connection="Input" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <RunWithE2 value="True" />
+    <DefaultTZ value="Local" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <IsTemplate value="False" />
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>NovaKart_Metrics</Name>
+      <Description />
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="440d9434-0ae3-4ab4-9744-761374d66308" />
+      <Telemetry>
+        <PreviousWorkflowId value="d2a02adc-8f2f-4d4f-aba5-388f946e63e2" />
+        <OriginWorkflowId value="d2a02adc-8f2f-4d4f-aba5-388f946e63e2" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Events>
+      <Enabled value="True" />
+    </Events>
+  </Properties>
+</AlteryxDocument>

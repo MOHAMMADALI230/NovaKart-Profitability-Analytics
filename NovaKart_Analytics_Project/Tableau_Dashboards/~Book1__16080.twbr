@@ -1,0 +1,2474 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.1003.1601                               -->
+<workbook original-version='18.1' source-build='2025.2.4 (20252.25.1003.1601)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Orders_clean' inline='true' name='federated.0kyzgfp1dr8bdn157jthp1xsgdib' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Orders_clean' name='textscan.0gvapbg007182o1gpq0s10xber6q'>
+            <connection class='textscan' directory='C:/Users/MYPC/OneDrive/Documents/NovaKart_Analytics_Project/Data_Processed' filename='Orders_clean.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0gvapbg007182o1gpq0s10xber6q' name='Orders_clean.csv' table='[Orders_clean#csv]' type='table'>
+          <columns character-set='windows-1252' header='yes' locale='en_IN' separator=','>
+            <column datatype='string' name='Order ID' ordinal='0' />
+            <column datatype='datetime' name='Order Date' ordinal='1' />
+            <column datatype='datetime' name='Ship Date' ordinal='2' />
+            <column datatype='string' name='Customer ID' ordinal='3' />
+            <column datatype='string' name='Product ID' ordinal='4' />
+            <column datatype='string' name='Category' ordinal='5' />
+            <column datatype='string' name='Sub-Category' ordinal='6' />
+            <column datatype='real' name='Revenue' ordinal='7' />
+            <column datatype='integer' name='Quantity' ordinal='8' />
+            <column datatype='real' name='Discount' ordinal='9' />
+            <column datatype='real' name='Profit' ordinal='10' />
+            <column datatype='string' name='Region' ordinal='11' />
+            <column datatype='string' name='Country' ordinal='12' />
+            <column datatype='string' name='State' ordinal='13' />
+            <column datatype='string' name='City' ordinal='14' />
+            <column datatype='string' name='Customer Name' ordinal='15' />
+            <column datatype='string' name='Segment' ordinal='16' />
+            <column datatype='real' name='Cost_Price' ordinal='17' />
+            <column datatype='string' name='Returned' ordinal='18' />
+            <column datatype='string' name='Return_Reason' ordinal='19' />
+            <column datatype='real' name='COGS' ordinal='20' />
+            <column datatype='real' name='Margin' ordinal='21' />
+            <column datatype='real' name='Margin_pct' ordinal='22' />
+            <column datatype='integer' name='Return_flag' ordinal='23' />
+            <column datatype='real' name='Net_Profit_After_Returns' ordinal='24' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Orders_clean.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;ibm-5348_P100-1997&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Order ID</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Order ID]</local-name>
+            <parent-name>[Orders_clean.csv]</parent-name>
+            <remote-alias>Order ID</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Order Date</remote-name>
+            <remote-type>135</remote-type>
+            <local-name>[Order Date]</local-name>
+            <parent-name>[Orders_clean.csv]</parent-name>
+            <remote-alias>Order Date</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Ship Date</remote-name>
+            <remote-type>135</remote-type>
+            <local-name>[Ship Date]</local-name>
+            <parent-name>[Orders_clean.csv]</parent-name>
+            <remote-alias>Ship Date</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Customer ID</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Customer ID]</local-name>
+            <parent-name>[Orders_clean.csv]</parent-name>
+            <remote-alias>Customer ID</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Product ID</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Product ID]</local-name>
+            <parent-name>[Orders_clean.csv]</parent-name>
+            <remote-alias>Product ID</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Category</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Category]</local-name>
+            <parent-name>[Orders_clean.csv]</parent-name>
+            <remote-alias>Category</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Sub-Category</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Sub-Category]</local-name>
+            <parent-name>[Orders_clean.csv]</parent-name>
+            <remote-alias>Sub-Category</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Revenue</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Revenue]</local-name>
+            <parent-name>[Orders_clean.csv]</parent-name>
+            <remote-alias>Revenue</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Quantity</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Quantity]</local-name>
+            <parent-name>[Orders_clean.csv]</parent-name>
+            <remote-alias>Quantity</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Discount</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Discount]</local-name>
+            <parent-name>[Orders_clean.csv]</parent-name>
+            <remote-alias>Discount</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Profit</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Profit]</local-name>
+            <parent-name>[Orders_clean.csv]</parent-name>
+            <remote-alias>Profit</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Region</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Region]</local-name>
+            <parent-name>[Orders_clean.csv]</parent-name>
+            <remote-alias>Region</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Country</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Country]</local-name>
+            <parent-name>[Orders_clean.csv]</parent-name>
+            <remote-alias>Country</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>State</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[State]</local-name>
+            <parent-name>[Orders_clean.csv]</parent-name>
+            <remote-alias>State</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>City</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[City]</local-name>
+            <parent-name>[Orders_clean.csv]</parent-name>
+            <remote-alias>City</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Customer Name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Customer Name]</local-name>
+            <parent-name>[Orders_clean.csv]</parent-name>
+            <remote-alias>Customer Name</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Segment</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Segment]</local-name>
+            <parent-name>[Orders_clean.csv]</parent-name>
+            <remote-alias>Segment</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Cost_Price</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Cost_Price]</local-name>
+            <parent-name>[Orders_clean.csv]</parent-name>
+            <remote-alias>Cost_Price</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Returned</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Returned]</local-name>
+            <parent-name>[Orders_clean.csv]</parent-name>
+            <remote-alias>Returned</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Return_Reason</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Return_Reason]</local-name>
+            <parent-name>[Orders_clean.csv]</parent-name>
+            <remote-alias>Return_Reason</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>COGS</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[COGS]</local-name>
+            <parent-name>[Orders_clean.csv]</parent-name>
+            <remote-alias>COGS</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Margin</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Margin]</local-name>
+            <parent-name>[Orders_clean.csv]</parent-name>
+            <remote-alias>Margin</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Margin_pct</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Margin_pct]</local-name>
+            <parent-name>[Orders_clean.csv]</parent-name>
+            <remote-alias>Margin_pct</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Return_flag</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Return_flag]</local-name>
+            <parent-name>[Orders_clean.csv]</parent-name>
+            <remote-alias>Return_flag</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Net_Profit_After_Returns</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Net_Profit_After_Returns]</local-name>
+            <parent-name>[Orders_clean.csv]</parent-name>
+            <remote-alias>Net_Profit_After_Returns</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Cogs' datatype='real' name='[COGS]' role='measure' type='quantitative' />
+      <column caption='Margin %' datatype='real' name='[Calculation_1481965769465896960]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='IF SUM([Revenue]) = 0 THEN 0&#13;&#10;ELSE SUM([Margin]) / SUM([Revenue])&#13;&#10;END' />
+      </column>
+      <column caption='Profit lost in Returns' datatype='real' name='[Calculation_1481965769466093569]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([Margin]) - SUM([Net_Profit_After_Returns])' />
+      </column>
+      <column caption='Order Month' datatype='datetime' name='[Calculation_1481965769544671234]' role='dimension' type='ordinal'>
+        <calculation class='tableau' formula='DATETRUNC(&apos;month&apos;, [Order Date])' />
+      </column>
+      <column caption='Loss Flag' datatype='string' name='[Calculation_1481965769544945667]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [Margin] &lt; 0 THEN &quot;Loss&quot;&#13;&#10;ELSE &quot;Profit&quot;&#13;&#10;END' />
+      </column>
+      <column caption='Loss-Making Products Count' datatype='string' name='[Calculation_1481965769579802628]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [Margin] &lt; 0 THEN [Product ID] END' />
+      </column>
+      <column datatype='string' name='[Category]' role='dimension' type='nominal' />
+      <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+      <column caption='Cost Price' datatype='real' name='[Cost_Price]' role='measure' type='quantitative' />
+      <column datatype='string' name='[Country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+      <column datatype='real' name='[Discount]' role='measure' type='quantitative' />
+      <column datatype='real' name='[Margin]' role='measure' type='quantitative' />
+      <column caption='Margin pct' datatype='real' name='[Margin_pct]' role='measure' type='quantitative' />
+      <column caption='Net Profit After Returns' datatype='real' name='[Net_Profit_After_Returns]' role='measure' type='quantitative' />
+      <column caption='Return Reason' datatype='string' name='[Return_Reason]' role='dimension' type='nominal' />
+      <column caption='Return flag' datatype='integer' name='[Return_flag]' role='measure' type='quantitative' />
+      <column datatype='real' name='[Revenue]' role='measure' type='quantitative' />
+      <column datatype='string' name='[State]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='Orders_clean.csv' datatype='table' name='[__tableau_internal_object_id__].[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]' role='measure' type='quantitative' />
+      <column-instance column='[Discount]' derivation='Avg' name='[avg:Discount:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Margin]' derivation='Sum' name='[sum:Margin:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Net_Profit_After_Returns]' derivation='Sum' name='[sum:Net_Profit_After_Returns:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Return_flag]' derivation='Sum' name='[sum:Return_flag:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Revenue]' derivation='Sum' name='[sum:Revenue:qk]' pivot='key' type='quantitative' />
+      <group caption='Action (Category)' hidden='true' name='[Action (Category)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[Category]' />
+        </groupfilter>
+      </group>
+      <drill-paths>
+        <drill-path name='Country, State, City'>
+          <field>[Country]</field>
+          <field>[State]</field>
+          <field>[City]</field>
+        </drill-path>
+      </drill-paths>
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/MYPC/AppData/Local/Temp/TableauTemp/#TableauTemp_1oep7jg165cy1s10buivi1qu5j44.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/11/2025 08:07:06 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>Order ID</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Order ID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Order ID</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Orders_clean.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5009</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Order Date</remote-name>
+              <remote-type>135</remote-type>
+              <local-name>[Order Date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Order Date</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Orders_clean.csv</family>
+              <local-type>datetime</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>1129</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Ship Date</remote-name>
+              <remote-type>135</remote-type>
+              <local-name>[Ship Date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Ship Date</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Orders_clean.csv</family>
+              <local-type>datetime</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>1202</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Customer ID</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Customer ID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Customer ID</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Orders_clean.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>912</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Product ID</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Product ID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Product ID</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Orders_clean.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1517</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Category</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Category]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Category</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Orders_clean.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Sub-Category</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Sub-Category]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Sub-Category</remote-alias>
+              <ordinal>6</ordinal>
+              <family>Orders_clean.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>17</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Revenue</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Revenue]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Revenue</remote-alias>
+              <ordinal>7</ordinal>
+              <family>Orders_clean.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2205</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Quantity</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Quantity]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Quantity</remote-alias>
+              <ordinal>8</ordinal>
+              <family>Orders_clean.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>15</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Discount</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Discount]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Discount</remote-alias>
+              <ordinal>9</ordinal>
+              <family>Orders_clean.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>14</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Profit</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Profit]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Profit</remote-alias>
+              <ordinal>10</ordinal>
+              <family>Orders_clean.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2514</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Region</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Region]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Region</remote-alias>
+              <ordinal>11</ordinal>
+              <family>Orders_clean.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Country</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Country]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Country</remote-alias>
+              <ordinal>12</ordinal>
+              <family>Orders_clean.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>State</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[State]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>State</remote-alias>
+              <ordinal>13</ordinal>
+              <family>Orders_clean.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>46</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>City</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[City]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>City</remote-alias>
+              <ordinal>14</ordinal>
+              <family>Orders_clean.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>480</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Customer Name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Customer Name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Customer Name</remote-alias>
+              <ordinal>15</ordinal>
+              <family>Orders_clean.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>912</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Segment</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Segment]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Segment</remote-alias>
+              <ordinal>16</ordinal>
+              <family>Orders_clean.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Cost_Price</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Cost_Price]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Cost_Price</remote-alias>
+              <ordinal>17</ordinal>
+              <family>Orders_clean.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1515</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Returned</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Returned]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Returned</remote-alias>
+              <ordinal>18</ordinal>
+              <family>Orders_clean.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Return_Reason</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Return_Reason]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Return_Reason</remote-alias>
+              <ordinal>19</ordinal>
+              <family>Orders_clean.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>COGS</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[COGS]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>COGS</remote-alias>
+              <ordinal>20</ordinal>
+              <family>Orders_clean.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2526</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Margin</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Margin]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Margin</remote-alias>
+              <ordinal>21</ordinal>
+              <family>Orders_clean.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5009</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Margin_pct</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Margin_pct]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Margin_pct</remote-alias>
+              <ordinal>22</ordinal>
+              <family>Orders_clean.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5009</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Return_flag</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Return_flag]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Return_flag</remote-alias>
+              <ordinal>23</ordinal>
+              <family>Orders_clean.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Net_Profit_After_Returns</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Net_Profit_After_Returns]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Net_Profit_After_Returns</remote-alias>
+              <ordinal>24</ordinal>
+              <family>Orders_clean.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4690</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[:Measure Names]' palette='gray_10_0' type='palette'>
+            <map to='#2a5783'>
+              <bucket>&quot;[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Net_Profit_After_Returns:qk]&quot;</bucket>
+            </map>
+            <map to='#2a5783'>
+              <bucket>&quot;[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Revenue:qk]&quot;</bucket>
+            </map>
+            <map to='#6798c1'>
+              <bucket>&quot;[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Return_flag:qk]&quot;</bucket>
+            </map>
+            <map to='#b9ddf1'>
+              <bucket>&quot;[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[avg:Discount:qk]&quot;</bucket>
+            </map>
+            <map to='#c5c7c6'>
+              <bucket>&quot;[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Margin:qk]&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Orders_clean.csv' id='Orders_clean.csv_9D7F923D813B404CA43C8147D3820B8B'>
+            <properties context=''>
+              <relation connection='textscan.0gvapbg007182o1gpq0s10xber6q' name='Orders_clean.csv' table='[Orders_clean#csv]' type='table'>
+                <columns character-set='windows-1252' header='yes' locale='en_IN' separator=','>
+                  <column datatype='string' name='Order ID' ordinal='0' />
+                  <column datatype='datetime' name='Order Date' ordinal='1' />
+                  <column datatype='datetime' name='Ship Date' ordinal='2' />
+                  <column datatype='string' name='Customer ID' ordinal='3' />
+                  <column datatype='string' name='Product ID' ordinal='4' />
+                  <column datatype='string' name='Category' ordinal='5' />
+                  <column datatype='string' name='Sub-Category' ordinal='6' />
+                  <column datatype='real' name='Revenue' ordinal='7' />
+                  <column datatype='integer' name='Quantity' ordinal='8' />
+                  <column datatype='real' name='Discount' ordinal='9' />
+                  <column datatype='real' name='Profit' ordinal='10' />
+                  <column datatype='string' name='Region' ordinal='11' />
+                  <column datatype='string' name='Country' ordinal='12' />
+                  <column datatype='string' name='State' ordinal='13' />
+                  <column datatype='string' name='City' ordinal='14' />
+                  <column datatype='string' name='Customer Name' ordinal='15' />
+                  <column datatype='string' name='Segment' ordinal='16' />
+                  <column datatype='real' name='Cost_Price' ordinal='17' />
+                  <column datatype='string' name='Returned' ordinal='18' />
+                  <column datatype='string' name='Return_Reason' ordinal='19' />
+                  <column datatype='real' name='COGS' ordinal='20' />
+                  <column datatype='real' name='Margin' ordinal='21' />
+                  <column datatype='real' name='Margin_pct' ordinal='22' />
+                  <column datatype='integer' name='Return_flag' ordinal='23' />
+                  <column datatype='real' name='Net_Profit_After_Returns' ordinal='24' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <shared-views>
+    <shared-view name='federated.0kyzgfp1dr8bdn157jthp1xsgdib'>
+      <datasources>
+        <datasource caption='Orders_clean' name='federated.0kyzgfp1dr8bdn157jthp1xsgdib' />
+      </datasources>
+      <datasource-dependencies datasource='federated.0kyzgfp1dr8bdn157jthp1xsgdib'>
+        <column datatype='string' name='[Category]' role='dimension' type='nominal' />
+        <column datatype='datetime' name='[Order Date]' role='dimension' type='ordinal' />
+        <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+        <column-instance column='[Category]' derivation='None' name='[none:Category:nk]' pivot='key' type='nominal' />
+        <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+        <column-instance column='[Order Date]' derivation='Quarter' name='[qr:Order Date:ok]' pivot='key' type='ordinal' />
+      </datasource-dependencies>
+      <filter class='categorical' column='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Category:nk]'>
+        <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+          <groupfilter function='member' level='[none:Category:nk]' member='&quot;Furniture&quot;' />
+          <groupfilter function='member' level='[none:Category:nk]' member='&quot;Office Supplies&quot;' />
+          <groupfilter function='member' level='[none:Category:nk]' member='&quot;Technology&quot;' />
+        </groupfilter>
+      </filter>
+      <filter class='categorical' column='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Region:nk]'>
+        <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+          <groupfilter function='member' level='[none:Region:nk]' member='&quot;Central&quot;' />
+          <groupfilter function='member' level='[none:Region:nk]' member='&quot;East&quot;' />
+          <groupfilter function='member' level='[none:Region:nk]' member='&quot;South&quot;' />
+          <groupfilter function='member' level='[none:Region:nk]' member='&quot;West&quot;' />
+        </groupfilter>
+      </filter>
+      <filter class='categorical' column='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[qr:Order Date:ok]'>
+        <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+          <groupfilter function='member' level='[qr:Order Date:ok]' member='1' />
+          <groupfilter function='member' level='[qr:Order Date:ok]' member='2' />
+          <groupfilter function='member' level='[qr:Order Date:ok]' member='3' />
+          <groupfilter function='member' level='[qr:Order Date:ok]' member='4' />
+        </groupfilter>
+      </filter>
+    </shared-view>
+  </shared-views>
+  <worksheets>
+    <worksheet name='Category_Profitability'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Tableau Semibold' fontsize='12'>Category Profitability</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Orders_clean' name='federated.0kyzgfp1dr8bdn157jthp1xsgdib' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0kyzgfp1dr8bdn157jthp1xsgdib'>
+            <column datatype='string' name='[Category]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Margin]' role='measure' type='quantitative' />
+            <column datatype='datetime' name='[Order Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column-instance column='[Category]' derivation='None' name='[none:Category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Order Date]' derivation='Quarter' name='[qr:Order Date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Margin]' derivation='Sum' name='[sum:Margin:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Category:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Margin:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[qr:Order Date:ok]</column>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Region:nk]</column>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Category:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='field-labels'>
+            <format attr='color' value='#1b1b1b' />
+            <format attr='font-family' value='Tableau Regular' />
+            <format attr='font-weight' value='bold' />
+            <format attr='font-size' value='9' />
+          </style-rule>
+          <style-rule element='field-labels-spanner'>
+            <format attr='color' scope='cols' value='#000000' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='font-family' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Margin:qk]' value='Tableau Regular' />
+            <format attr='color' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Margin:qk]' value='#555555' />
+            <format attr='color' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Category:nk]' value='#555555' />
+            <format attr='font-family' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Category:nk]' value='Tableau Book' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Margin:qk]' type='custom-interpolated'>
+              <color-palette custom='true' name='' type='ordered-diverging'>
+                <color>#e13639</color>
+                <color>#e04548</color>
+                <color>#df5456</color>
+                <color>#de6365</color>
+                <color>#de7274</color>
+                <color>#dd8183</color>
+                <color>#dc9091</color>
+                <color>#db9fa0</color>
+                <color>#dbadae</color>
+                <color>#dabcbc</color>
+                <color>#d9caca</color>
+                <color>#d9d9d9</color>
+                <color>#c2cec6</color>
+                <color>#adc4b5</color>
+                <color>#99baa5</color>
+                <color>#86b095</color>
+                <color>#74a686</color>
+                <color>#649b78</color>
+                <color>#54916a</color>
+                <color>#46875e</color>
+                <color>#397d52</color>
+                <color>#2e7347</color>
+                <color>#24693d</color>
+              </color-palette>
+            </encoding>
+          </style-rule>
+          <style-rule element='axis-title'>
+            <format attr='font-size' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Margin:qk]' value='9' />
+            <format attr='color' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Margin:qk]' value='#1b1b1b' />
+            <format attr='font-weight' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Margin:qk]' value='bold' />
+          </style-rule>
+          <style-rule element='quick-filter'>
+            <format attr='title' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[qr:Order Date:ok]' value='Order Date'>
+              <formatted-text>
+                <run>Order Date</run>
+              </formatted-text>
+            </format>
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Margin:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Category:nk]</rows>
+        <cols>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Margin:qk]</cols>
+      </table>
+      <simple-id uuid='{EF37ECDD-A680-45BE-A15B-5577EEF62D76}' />
+    </worksheet>
+    <worksheet name='KPI 2'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#000000' fontname='Tableau Semibold' fontsize='12'>Total Margin</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Orders_clean' name='federated.0kyzgfp1dr8bdn157jthp1xsgdib' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0kyzgfp1dr8bdn157jthp1xsgdib'>
+            <column datatype='string' name='[Category]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Margin]' role='measure' type='quantitative' />
+            <column datatype='datetime' name='[Order Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column-instance column='[Category]' derivation='None' name='[none:Category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Order Date]' derivation='Quarter' name='[qr:Order Date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Margin]' derivation='Sum' name='[sum:Margin:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[qr:Order Date:ok]</column>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Region:nk]</column>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Category:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Margin:qk]' value='c&quot;$&quot;#,##0,.00K;(&quot;$&quot;#,##0,.00K)' />
+            <format attr='font-family' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Margin:qk]' value='Tableau Bold' />
+            <format attr='font-weight' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Margin:qk]' value='bold' />
+            <format attr='color' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Margin:qk]' value='#000000' />
+            <format attr='font-size' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Margin:qk]' value='12' />
+            <format attr='text-align' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Margin:qk]' value='center' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-align' scope='rows' value='left' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Margin:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{9909BFA4-6056-4818-9558-666403214601}' />
+    </worksheet>
+    <worksheet name='KPI 3'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#1b1b1b' fontname='Tableau Semibold' fontsize='12'>Margin %</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Orders_clean' name='federated.0kyzgfp1dr8bdn157jthp1xsgdib' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0kyzgfp1dr8bdn157jthp1xsgdib'>
+            <column caption='Margin %' datatype='real' name='[Calculation_1481965769465896960]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF SUM([Revenue]) = 0 THEN 0&#13;&#10;ELSE SUM([Margin]) / SUM([Revenue])&#13;&#10;END' />
+            </column>
+            <column datatype='string' name='[Category]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Margin]' role='measure' type='quantitative' />
+            <column datatype='datetime' name='[Order Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Revenue]' role='measure' type='quantitative' />
+            <column-instance column='[Category]' derivation='None' name='[none:Category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Order Date]' derivation='Quarter' name='[qr:Order Date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Calculation_1481965769465896960]' derivation='User' name='[usr:Calculation_1481965769465896960:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[qr:Order Date:ok]</column>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Region:nk]</column>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Category:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='font-family' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[usr:Calculation_1481965769465896960:qk]' value='Tableau Bold' />
+            <format attr='color' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[usr:Calculation_1481965769465896960:qk]' value='#000000' />
+            <format attr='font-weight' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[usr:Calculation_1481965769465896960:qk]' value='bold' />
+            <format attr='text-format' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[usr:Calculation_1481965769465896960:qk]' value='p0.0%' />
+            <format attr='font-size' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[usr:Calculation_1481965769465896960:qk]' value='12' />
+            <format attr='text-align' value='center' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[usr:Calculation_1481965769465896960:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{C89CF95D-F7BF-4E34-B8CA-26C357B8C40C}' />
+    </worksheet>
+    <worksheet name='KPI 4'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#000000' fontname='Tableau Semibold' fontsize='12'>Profit Lost in Returns</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Orders_clean' name='federated.0kyzgfp1dr8bdn157jthp1xsgdib' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0kyzgfp1dr8bdn157jthp1xsgdib'>
+            <column caption='Profit lost in Returns' datatype='real' name='[Calculation_1481965769466093569]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([Margin]) - SUM([Net_Profit_After_Returns])' />
+            </column>
+            <column datatype='string' name='[Category]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Margin]' role='measure' type='quantitative' />
+            <column caption='Net Profit After Returns' datatype='real' name='[Net_Profit_After_Returns]' role='measure' type='quantitative' />
+            <column datatype='datetime' name='[Order Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column-instance column='[Category]' derivation='None' name='[none:Category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Order Date]' derivation='Quarter' name='[qr:Order Date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Calculation_1481965769466093569]' derivation='User' name='[usr:Calculation_1481965769466093569:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[qr:Order Date:ok]</column>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Region:nk]</column>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Category:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='font-family' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[usr:Calculation_1481965769466093569:qk]' value='Tableau Bold' />
+            <format attr='font-weight' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[usr:Calculation_1481965769466093569:qk]' value='bold' />
+            <format attr='text-format' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[usr:Calculation_1481965769466093569:qk]' value='*&quot;$&quot;#,##0,.00K;(&quot;$&quot;#,##0,.00K)' />
+            <format attr='color' value='#ff0000' />
+            <format attr='color' data-class='total' scope='cols' value='#e15759' />
+            <format attr='text-align' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[usr:Calculation_1481965769466093569:qk]' value='center' />
+            <format attr='font-size' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[usr:Calculation_1481965769466093569:qk]' value='12' />
+            <format attr='color' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[usr:Calculation_1481965769466093569:qk]' value='#e15759' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[usr:Calculation_1481965769466093569:qk]' max='-3021.2330999999999' min='-3021.2330999999999' type='custom-interpolated'>
+              <color-palette custom='true' name='' type='ordered-diverging'>
+                <color>#e14e50</color>
+                <color>#df6567</color>
+                <color>#de7d7e</color>
+                <color>#dd9495</color>
+                <color>#dbabac</color>
+                <color>#dac2c2</color>
+                <color>#d9d9d9</color>
+                <color>#dfbaba</color>
+                <color>#e59999</color>
+                <color>#ec7676</color>
+                <color>#f25050</color>
+                <color>#f82929</color>
+                <color>#ff0000</color>
+              </color-palette>
+            </encoding>
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#e15759' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <color column='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[usr:Calculation_1481965769466093569:qk]' />
+              <text column='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[usr:Calculation_1481965769466093569:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-transparency' value='255' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{7D399D15-0369-4992-8295-CBF0654C9580}' />
+    </worksheet>
+    <worksheet name='KPI 5'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#000000' fontname='Tableau Semibold' fontsize='12'>Net Profit After Returns</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Orders_clean' name='federated.0kyzgfp1dr8bdn157jthp1xsgdib' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0kyzgfp1dr8bdn157jthp1xsgdib'>
+            <column datatype='string' name='[Category]' role='dimension' type='nominal' />
+            <column caption='Net Profit After Returns' datatype='real' name='[Net_Profit_After_Returns]' role='measure' type='quantitative' />
+            <column datatype='datetime' name='[Order Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column-instance column='[Category]' derivation='None' name='[none:Category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Order Date]' derivation='Quarter' name='[qr:Order Date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Net_Profit_After_Returns]' derivation='Sum' name='[sum:Net_Profit_After_Returns:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[qr:Order Date:ok]</column>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Region:nk]</column>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Category:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='font-family' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Net_Profit_After_Returns:qk]' value='Tableau Bold' />
+            <format attr='font-weight' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Net_Profit_After_Returns:qk]' value='bold' />
+            <format attr='color' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Net_Profit_After_Returns:qk]' value='#000000' />
+            <format attr='text-format' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Net_Profit_After_Returns:qk]' value='c&quot;$&quot;#,##0,.00K;(&quot;$&quot;#,##0,.00K)' />
+            <format attr='text-align' data-class='total' scope='rows' value='center' />
+            <format attr='text-align' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Net_Profit_After_Returns:qk]' value='center' />
+            <format attr='font-size' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Net_Profit_After_Returns:qk]' value='12' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-align' value='center' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Net_Profit_After_Returns:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{4B79C62E-F185-45A2-B58E-EB23496DA7A5}' />
+    </worksheet>
+    <worksheet name='KPI 6'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#1b1b1b' fontname='Tableau Semibold'>Loss-Making Products Count</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Orders_clean' name='federated.0kyzgfp1dr8bdn157jthp1xsgdib' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0kyzgfp1dr8bdn157jthp1xsgdib'>
+            <column caption='Loss-Making Products Count' datatype='string' name='[Calculation_1481965769579802628]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [Margin] &lt; 0 THEN [Product ID] END' />
+            </column>
+            <column datatype='string' name='[Category]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Margin]' role='measure' type='quantitative' />
+            <column datatype='datetime' name='[Order Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Product ID]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_1481965769579802628]' derivation='CountD' name='[ctd:Calculation_1481965769579802628:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Category]' derivation='None' name='[none:Category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Order Date]' derivation='Quarter' name='[qr:Order Date:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[qr:Order Date:ok]</column>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Region:nk]</column>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Category:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='font-family' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[ctd:Calculation_1481965769579802628:qk]' value='Tableau Bold' />
+            <format attr='font-weight' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[ctd:Calculation_1481965769579802628:qk]' value='bold' />
+            <format attr='color' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[ctd:Calculation_1481965769579802628:qk]' value='#000000' />
+            <format attr='font-size' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[ctd:Calculation_1481965769579802628:qk]' value='14' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[ctd:Calculation_1481965769579802628:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{817FACDF-E38C-483D-A929-3C07C229A30D}' />
+    </worksheet>
+    <worksheet name='Sheet 10'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Tableau Semibold' fontsize='12'>Loss-Making Products</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Orders_clean' name='federated.0kyzgfp1dr8bdn157jthp1xsgdib' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0kyzgfp1dr8bdn157jthp1xsgdib'>
+            <column datatype='string' name='[Category]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Margin]' role='measure' type='quantitative' />
+            <column datatype='datetime' name='[Order Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column caption='Return flag' datatype='integer' name='[Return_flag]' role='measure' type='quantitative' />
+            <column datatype='real' name='[Revenue]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Sub-Category]' role='dimension' type='nominal' />
+            <column-instance column='[Category]' derivation='None' name='[none:Category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Sub-Category]' derivation='None' name='[none:Sub-Category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Order Date]' derivation='Quarter' name='[qr:Order Date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Margin]' derivation='Sum' name='[sum:Margin:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Return_flag]' derivation='Sum' name='[sum:Return_flag:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Revenue]' derivation='Sum' name='[sum:Revenue:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Margin:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Revenue:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Return_flag:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <manual-sort column='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[:Measure Names]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Margin:qk]&quot;</bucket>
+              <bucket>&quot;[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Revenue:qk]&quot;</bucket>
+              <bucket>&quot;[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Return_flag:qk]&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <filter class='categorical' column='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Sub-Category:nk]'>
+            <groupfilter function='level-members' level='[none:Sub-Category:nk]' />
+          </filter>
+          <filter class='quantitative' column='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Margin:qk]' included-values='in-range'>
+            <max>864.0</max>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Sub-Category:nk]' direction='ASC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Margin:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[:Measure Names]</column>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Margin:qk]</column>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Sub-Category:nk]</column>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[qr:Order Date:ok]</column>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Region:nk]</column>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Category:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[:Measure Names]' value='58' />
+            <format attr='color' value='#333333' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='width' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Sub-Category:nk]' value='92' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='font-size' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[:Measure Names]' value='10' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[Multiple Values]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Sub-Category:nk]</rows>
+        <cols>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[:Measure Names]</cols>
+      </table>
+      <simple-id uuid='{7D1CB87F-F740-4DE6-929A-9D341FCBB73E}' />
+    </worksheet>
+    <worksheet name='Sheet 11'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Tableau Semibold' fontsize='12'>Monthly Trend</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Orders_clean' name='federated.0kyzgfp1dr8bdn157jthp1xsgdib' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0kyzgfp1dr8bdn157jthp1xsgdib'>
+            <column caption='Order Month' datatype='datetime' name='[Calculation_1481965769544671234]' role='dimension' type='ordinal'>
+              <calculation class='tableau' formula='DATETRUNC(&apos;month&apos;, [Order Date])' />
+            </column>
+            <column datatype='string' name='[Category]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Margin]' role='measure' type='quantitative' />
+            <column datatype='datetime' name='[Order Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Revenue]' role='measure' type='quantitative' />
+            <column-instance column='[Category]' derivation='None' name='[none:Category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Order Date]' derivation='Quarter' name='[qr:Order Date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Margin]' derivation='Sum' name='[sum:Margin:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Revenue]' derivation='Sum' name='[sum:Revenue:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_1481965769544671234]' derivation='Year-Trunc' name='[tyr:Calculation_1481965769544671234:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[qr:Order Date:ok]</column>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Region:nk]</column>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Category:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Revenue:qk]' field-type='quantitative' fold='true' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='font-size' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Revenue:qk]' value='10' />
+            <format attr='color' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Revenue:qk]' value='#000000' />
+            <format attr='border-width' scope='cols' value='0' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='border-width' data-class='total' scope='cols' value='0' />
+            <format attr='border-style' data-class='total' scope='cols' value='none' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[:Measure Names]' value='#1b1b1b' />
+            <format attr='color' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Revenue:qk]' value='#555555' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='border-width' data-class='total' scope='cols' value='0' />
+            <format attr='border-style' data-class='total' scope='cols' value='none' />
+          </style-rule>
+          <style-rule element='table-div'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='axis-title'>
+            <format attr='font-size' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Margin:qk]' value='10' />
+            <format attr='color' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Margin:qk]' value='#1b1b1b' />
+            <format attr='color' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[tyr:Calculation_1481965769544671234:qk]' value='#1b1b1b' />
+            <format attr='font-size' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[tyr:Calculation_1481965769544671234:qk]' value='10' />
+            <format attr='color' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Revenue:qk]' value='#1b1b1b' />
+            <format attr='font-size' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Revenue:qk]' value='10' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[:Measure Names]' />
+            </encodings>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Margin:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[:Measure Names]' />
+            </encodings>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Revenue:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[:Measure Names]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>([federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Margin:qk] + [federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Revenue:qk])</rows>
+        <cols>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[tyr:Calculation_1481965769544671234:qk]</cols>
+      </table>
+      <simple-id uuid='{6A4C6FCD-F5AC-4549-9821-1E0EA02C5730}' />
+    </worksheet>
+    <worksheet name='Sheet 12'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Tableau Semibold' fontsize='12'>Margin vs Net Profit After Returns</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Orders_clean' name='federated.0kyzgfp1dr8bdn157jthp1xsgdib' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0kyzgfp1dr8bdn157jthp1xsgdib'>
+            <column datatype='string' name='[Category]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Margin]' role='measure' type='quantitative' />
+            <column caption='Net Profit After Returns' datatype='real' name='[Net_Profit_After_Returns]' role='measure' type='quantitative' />
+            <column datatype='datetime' name='[Order Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column-instance column='[Category]' derivation='None' name='[none:Category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Order Date]' derivation='Quarter' name='[qr:Order Date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Margin]' derivation='Sum' name='[sum:Margin:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Net_Profit_After_Returns]' derivation='Sum' name='[sum:Net_Profit_After_Returns:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Margin:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Net_Profit_After_Returns:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Category:nk]</column>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Region:nk]</column>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[qr:Order Date:ok]</column>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[:Measure Names]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='font-weight' data-class='subtotal' scope='rows' value='normal' />
+          </style-rule>
+          <style-rule element='field-labels'>
+            <format attr='color' value='#1b1b1b' />
+            <format attr='font-size' value='10' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='display' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[:Measure Names]' value='false' />
+          </style-rule>
+          <style-rule element='table-div'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='axis-title'>
+            <format attr='color' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[Multiple Values]' value='#1b1b1b' />
+            <format attr='font-size' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[Multiple Values]' value='10' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[:Measure Names]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[Multiple Values]</rows>
+        <cols>([federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Category:nk] / [federated.0kyzgfp1dr8bdn157jthp1xsgdib].[:Measure Names])</cols>
+      </table>
+      <simple-id uuid='{F24BEA55-6B17-40C2-8F94-E38A7D241532}' />
+    </worksheet>
+    <worksheet name='Sheet 13'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Orders_clean' name='federated.0kyzgfp1dr8bdn157jthp1xsgdib' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0kyzgfp1dr8bdn157jthp1xsgdib'>
+            <column datatype='string' name='[Category]' role='dimension' type='nominal' />
+            <column datatype='datetime' name='[Order Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column-instance column='[Category]' derivation='None' name='[none:Category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Order Date]' derivation='Quarter' name='[qr:Order Date:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[qr:Order Date:ok]</column>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Category:nk]</column>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Region:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{09F5B36F-4594-4053-BA50-1627E227B4AE}' />
+    </worksheet>
+    <worksheet name='Sheet 8'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Tableau Semibold'>Category Profit vs Net Profit After Returns</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Orders_clean' name='federated.0kyzgfp1dr8bdn157jthp1xsgdib' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0kyzgfp1dr8bdn157jthp1xsgdib'>
+            <column datatype='string' name='[Category]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Margin]' role='measure' type='quantitative' />
+            <column caption='Net Profit After Returns' datatype='real' name='[Net_Profit_After_Returns]' role='measure' type='quantitative' />
+            <column datatype='datetime' name='[Order Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column-instance column='[Category]' derivation='None' name='[none:Category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Order Date]' derivation='Quarter' name='[qr:Order Date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Margin]' derivation='Sum' name='[sum:Margin:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Net_Profit_After_Returns]' derivation='Sum' name='[sum:Net_Profit_After_Returns:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Margin:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Net_Profit_After_Returns:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[:Measure Names]</column>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[qr:Order Date:ok]</column>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Region:nk]</column>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Category:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='label'>
+            <format attr='color' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[Multiple Values]' value='#555555' />
+            <format attr='color' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Category:nk]' value='#555555' />
+            <format attr='color' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[:Measure Names]' value='#555555' />
+          </style-rule>
+          <style-rule element='axis-title'>
+            <format attr='color' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[Multiple Values]' value='#1b1b1b' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[:Measure Names]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[Multiple Values]</rows>
+        <cols>([federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Category:nk] / [federated.0kyzgfp1dr8bdn157jthp1xsgdib].[:Measure Names])</cols>
+      </table>
+      <simple-id uuid='{1538D54A-7CE6-4B76-8469-BA4FFB276A41}' />
+    </worksheet>
+    <worksheet name='Sheet 9'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Tableau Semibold'>Sub-Category Profit vs Discount</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Orders_clean' name='federated.0kyzgfp1dr8bdn157jthp1xsgdib' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0kyzgfp1dr8bdn157jthp1xsgdib'>
+            <column datatype='string' name='[Category]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Discount]' role='measure' type='quantitative' />
+            <column datatype='real' name='[Margin]' role='measure' type='quantitative' />
+            <column datatype='datetime' name='[Order Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Revenue]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Sub-Category]' role='dimension' type='nominal' />
+            <column-instance column='[Sub-Category]' derivation='Attribute' name='[attr:Sub-Category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Discount]' derivation='Avg' name='[avg:Discount:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Category]' derivation='None' name='[none:Category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Order Date]' derivation='Quarter' name='[qr:Order Date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Margin]' derivation='Sum' name='[sum:Margin:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Revenue]' derivation='Sum' name='[sum:Revenue:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[qr:Order Date:ok]</column>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Region:nk]</column>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Category:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane id='6' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <encodings>
+              <color column='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Category:nk]' />
+              <size column='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Revenue:qk]' />
+              <tooltip column='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[attr:Sub-Category:nk]' />
+              <tooltip column='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Revenue:qk]' />
+              <tooltip column='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Margin:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Margin:qk]</rows>
+        <cols>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[avg:Discount:qk]</cols>
+      </table>
+      <simple-id uuid='{796BA595-13C6-4A03-9DB2-BA6E2AD7B14E}' />
+    </worksheet>
+    <worksheet name='Total Revenue'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#1b1b1b' fontname='Tableau Semibold' fontsize='12'>Total Revenue</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Orders_clean' name='federated.0kyzgfp1dr8bdn157jthp1xsgdib' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0kyzgfp1dr8bdn157jthp1xsgdib'>
+            <column datatype='string' name='[Category]' role='dimension' type='nominal' />
+            <column datatype='datetime' name='[Order Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Revenue]' role='measure' type='quantitative' />
+            <column-instance column='[Category]' derivation='None' name='[none:Category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Order Date]' derivation='Quarter' name='[qr:Order Date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Revenue]' derivation='Sum' name='[sum:Revenue:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[qr:Order Date:ok]</column>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Region:nk]</column>
+            <column>[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Category:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='font-weight' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Revenue:qk]' value='bold' />
+            <format attr='font-weight' data-class='subtotal' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Revenue:qk]' value='normal' />
+            <format attr='font-weight' data-class='total' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Revenue:qk]' value='normal' />
+            <format attr='font-family' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Revenue:qk]' value='Tableau Bold' />
+            <format attr='text-format' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Revenue:qk]' value='c&quot;$&quot;#,##0,.00K;(&quot;$&quot;#,##0,.00K)' />
+            <format attr='color' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Revenue:qk]' value='#000000' />
+            <format attr='font-size' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Revenue:qk]' value='12' />
+            <format attr='text-align' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Revenue:qk]' value='center' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='font-weight' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Revenue:qk]' value='normal' />
+          </style-rule>
+          <style-rule element='axis-title'>
+            <format attr='font-family' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Revenue:qk]' value='Tableau Bold' />
+            <format attr='font-weight' field='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Revenue:qk]' value='bold' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Revenue:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{88F1D0C3-0B6B-4595-9715-5D60D30F3F66}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <style />
+      <size maxheight='860' maxwidth='650' minheight='560' minwidth='420' />
+      <datasources>
+        <datasource caption='Orders_clean' name='federated.0kyzgfp1dr8bdn157jthp1xsgdib' />
+      </datasources>
+      <datasource-dependencies datasource='federated.0kyzgfp1dr8bdn157jthp1xsgdib'>
+        <column datatype='string' name='[Category]' role='dimension' type='nominal' />
+        <column datatype='datetime' name='[Order Date]' role='dimension' type='ordinal' />
+        <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+        <column-instance column='[Category]' derivation='None' name='[none:Category:nk]' pivot='key' type='nominal' />
+        <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+        <column-instance column='[Order Date]' derivation='Quarter' name='[qr:Order Date:ok]' pivot='key' type='ordinal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='16' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='100000' id='26' param='horz' type-v2='layout-flow' w='100000' x='0' y='0'>
+            <zone h='100000' id='22' param='horz' type-v2='layout-flow' w='75385' x='0' y='0'>
+              <zone h='100000' id='17' type-v2='layout-basic' w='75385' x='0' y='0' />
+            </zone>
+            <zone fixed-size='160' h='100000' id='25' is-fixed='true' param='vert' type-v2='layout-flow' w='24615' x='75385' y='0' />
+          </zone>
+        </zone>
+        <zone h='9070' id='6' name='KPI 4' w='26462' x='41538' y='581' />
+        <zone h='9186' id='10' name='KPI 2' w='19231' x='21846' y='465' />
+        <zone h='9302' id='12' name='KPI 5' w='30154' x='68154' y='698' />
+        <zone h='9106' id='13' name='Total Revenue' w='21846' x='615' y='506' />
+        <zone h='29651' id='14' name='Category_Profitability' w='57077' x='923' y='9419' />
+        <zone h='33605' id='20' name='Sheet 11' w='57077' x='769' y='38837' />
+        <zone h='25814' id='24' name='Sheet 10' w='42462' x='1077' y='71628' />
+        <zone h='7907' id='32' mode='checkdropdown' name='Category_Profitability' param='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[qr:Order Date:ok]' type-v2='filter' w='20923' x='58154' y='59419' />
+        <zone h='7558' id='33' mode='checkdropdown' name='Category_Profitability' param='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Region:nk]' type-v2='filter' w='20615' x='58154' y='64535' />
+        <zone h='6395' id='34' mode='checkdropdown' name='Category_Profitability' param='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Category:nk]' type-v2='filter' w='20769' x='79077' y='59186' />
+        <zone h='48488' id='35' name='Sheet 12' w='43692' x='59692' y='9535' />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1650' minheight='1650' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='37' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='100000' id='36' param='vert' type-v2='layout-flow' w='100000' x='0' y='0'>
+                <zone fixed-size='79' h='5273' id='10' is-fixed='true' name='KPI 2' w='100000' x='0' y='0'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='79' h='5273' id='13' is-fixed='true' name='Total Revenue' w='100000' x='0' y='5273'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='78' h='5212' id='6' is-fixed='true' name='KPI 4' w='100000' x='0' y='10546'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='80' h='5333' id='12' is-fixed='true' name='KPI 5' w='100000' x='0' y='15758'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='3152' id='32' mode='checkdropdown' name='Category_Profitability' param='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[qr:Order Date:ok]' type-v2='filter' w='100000' x='0' y='21091'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='3152' id='33' mode='checkdropdown' name='Category_Profitability' param='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Region:nk]' type-v2='filter' w='100000' x='0' y='24243'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='3152' id='34' mode='checkdropdown' name='Category_Profitability' param='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Category:nk]' type-v2='filter' w='100000' x='0' y='27395'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='255' h='15940' id='14' is-fixed='true' name='Category_Profitability' w='100000' x='0' y='30547'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='17455' id='35' is-fixed='true' name='Sheet 12' w='100000' x='0' y='46487'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='17455' id='20' is-fixed='true' name='Sheet 11' w='100000' x='0' y='63942'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='17455' id='24' is-fixed='true' name='Sheet 10' w='100000' x='0' y='81397'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{7C632C04-F8D1-4F0E-88FE-91D0FBF539F5}' />
+    </dashboard>
+    <dashboard name='Story 1' type='storyboard'>
+      <style />
+      <size maxheight='964' maxwidth='1016' minheight='964' minwidth='1016' />
+      <zones>
+        <zone h='100000' id='2' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98340' id='1' param='vert' removable='false' type-v2='layout-flow' w='98426' x='787' y='830'>
+            <zone h='3423' id='3' type-v2='title' w='98426' x='787' y='830' />
+            <zone h='10477' id='4' is-fixed='true' paired-zone-id='5' removable='false' type-v2='flipboard-nav' w='98426' x='787' y='4253' />
+            <zone h='84440' id='5' paired-zone-id='4' removable='false' type-v2='flipboard' w='98426' x='787' y='14730'>
+              <flipboard active-id='1' nav-type='caption' show-nav-arrows='true'>
+                <story-points>
+                  <story-point captured-sheet='Dashboard 1' id='1' />
+                </story-points>
+              </flipboard>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <simple-id uuid='{AF635B2F-041C-49E7-ADCC-B2860BD6979F}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'>
+    <window class='worksheet' name='Total Revenue'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{88B0CC86-0389-43A2-9D42-CE0D768E4911}' />
+    </window>
+    <window class='worksheet' name='KPI 2'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{28037F6E-7D7F-4DAC-B36E-B67DCB6415F4}' />
+    </window>
+    <window class='worksheet' name='KPI 3'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{8306AC45-254E-4C75-9EB6-589D01122593}' />
+    </window>
+    <window class='worksheet' name='KPI 4'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[usr:Calculation_1481965769466093569:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{7BA20AC5-5F99-405C-B446-797701313A72}' />
+    </window>
+    <window class='worksheet' name='KPI 5'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{8AC88B5A-843A-4DA7-97D6-4616BA571117}' />
+    </window>
+    <window class='worksheet' name='KPI 6'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{BBF49ACF-1194-4D38-9B01-24A5AF97AA96}' />
+    </window>
+    <window class='worksheet' name='Category_Profitability'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Margin:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{52ACA6FF-DA3A-411F-BB5E-ACA4401B2845}' />
+    </window>
+    <window class='worksheet' name='Sheet 8'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{069E554F-DABD-4F7A-96FB-27D86A183D44}' />
+    </window>
+    <window class='worksheet' name='Sheet 9'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='6' param='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Category:nk]' type='color' />
+            <card pane-specification-id='6' param='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[sum:Revenue:qk]' type='size' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{87368AF4-45EA-40E2-98FC-ECF17AF64A68}' />
+    </window>
+    <window class='worksheet' name='Sheet 10'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[:Measure Names]' type='highlighter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{8815CDBE-5A7B-4CC9-9781-B07CA56F20E1}' />
+    </window>
+    <window class='worksheet' name='Sheet 11'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='1' param='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{99910964-EFB3-41D2-AF15-D96F95F811E3}' />
+    </window>
+    <window class='worksheet' name='Sheet 12'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{1AE44599-01C6-4835-B7E4-4B18DD3861F4}' />
+    </window>
+    <window class='dashboard' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Category_Profitability'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI 2'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI 4'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI 5'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 10' />
+        <viewpoint name='Sheet 11'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 12'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Total Revenue'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <device-preview selected='Desktop' visible='true'>
+        <device name='Generic Desktop Monitor' type='Desktop' />
+      </device-preview>
+      <simple-id uuid='{9DC920E6-466B-4977-B8DC-6F51137A34AA}' />
+    </window>
+    <window class='worksheet' name='Sheet 13'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card mode='checkdropdown' param='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[qr:Order Date:ok]' type='filter' />
+            <card mode='checkdropdown' param='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Region:nk]' type='filter' />
+            <card mode='checkdropdown' param='[federated.0kyzgfp1dr8bdn157jthp1xsgdib].[none:Category:nk]' type='filter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{A9E8DA57-A7C0-4868-885A-31AC003B748B}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Story 1'>
+      <viewpoints />
+      <active id='4' />
+      <simple-id uuid='{7EDF683A-6173-4EEA-9DE9-B57ECB717447}' />
+    </window>
+  </windows>
+</workbook>

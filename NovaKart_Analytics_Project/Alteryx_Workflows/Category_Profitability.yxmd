@@ -1,0 +1,167 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2025.1" RunE2="T">
+  <Nodes>
+    <Node ToolID="1">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="66" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File OutputFileName="" FileFormat="19" SearchSubDirs="False" RecordLimit="">C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Processed\NovaKart_Metric.yxdb</File>
+          <FormatSpecificOptions />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>NovaKart_Metric.yxdb</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Order ID" size="255" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Orders$`" type="V_WString" />
+            <Field name="Order Date" size="19" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Orders$`" type="DateTime" />
+            <Field name="Ship Date" size="19" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Orders$`" type="DateTime" />
+            <Field name="Customer ID" size="255" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Orders$`" type="V_WString" />
+            <Field name="Product ID" size="255" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Orders$`" type="V_WString" />
+            <Field name="Category" size="255" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Orders$`" type="V_WString" />
+            <Field name="Sub-Category" size="255" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Orders$`" type="V_WString" />
+            <Field name="Revenue" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Orders$`" type="Double" />
+            <Field name="Quantity" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Orders$`" type="Double" />
+            <Field name="Discount" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Orders$`" type="Double" />
+            <Field name="Profit" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Orders$`" type="Double" />
+            <Field name="Region" size="255" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Orders$`" type="V_WString" />
+            <Field name="Country" size="255" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Orders$`" type="V_WString" />
+            <Field name="State" size="255" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Orders$`" type="V_WString" />
+            <Field name="City" size="255" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Orders$`" type="V_WString" />
+            <Field name="Customer Name" size="255" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Customers$`" type="V_WString" />
+            <Field name="Segment" size="255" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Customers$`" type="V_WString" />
+            <Field name="Cost_Price" source="File: C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Raw\Superstore Data.xls|||`Product_Cost$`" type="Double" />
+            <Field name="Returned" size="255" source="Formula: IF IsNull([Returned]) THEN &quot;No&quot; ELSE [Returned] ENDIF&#xA;" type="V_WString" />
+            <Field name="Return_Reason" size="255" source="Formula: IF IsNull([Return_Reason]) THEN &quot;N/A&quot; ELSE [Return_Reason] ENDIF&#xA;" type="V_WString" />
+            <Field name="COGS" source="Formula: [Cost_Price] * [Quantity] " type="Double" />
+            <Field name="Margin" source="Formula: [Revenue] - [COGS]" type="Double" />
+            <Field name="Margin_pct" source="Formula: IIF([Revenue] = 0, 0, [Margin] / [Revenue])&#xA;" type="Double" />
+            <Field name="Return_flag" source="Formula: IIF([Returned] = &quot;Yes&quot;, 1, 0)&#xA;" type="Int16" />
+            <Field name="Net_Profit_After_Returns" source="Formula: IIF([Return_Flag] = 1, 0, [Margin])&#xA;" type="Double" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="2">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+        <Position x="174" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SummarizeFields>
+            <SummarizeField field="Category" action="GroupBy" rename="Category" />
+            <SummarizeField field="Sub-Category" action="GroupBy" rename="Sub-Category" />
+            <SummarizeField field="Revenue" action="Sum" rename="Sum_Revenue" />
+            <SummarizeField field="Net_Profit_After_Returns" action="Sum" rename="Sum_Net_Profit_After_Returns" />
+            <SummarizeField field="Return_flag" action="Sum" rename="Count_Return_flag" />
+            <SummarizeField field="Order ID" action="Count" rename="Count_Rows" />
+          </SummarizeFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+    </Node>
+    <Node ToolID="3">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+        <Position x="282" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <File MaxRecords="" FileFormat="0">C:\Users\MYPC\OneDrive\Documents\NovaKart_Analytics_Project\Data_Processed\Category_Profitabilit.csv</File>
+          <Passwords />
+          <Disable>False</Disable>
+          <FormatSpecificOptions>
+            <LineEndStyle>CRLF</LineEndStyle>
+            <Delimeter>,</Delimeter>
+            <ForceQuotes>False</ForceQuotes>
+            <HeaderRow>True</HeaderRow>
+            <CodePage>28591</CodePage>
+            <WriteBOM>True</WriteBOM>
+            <SuppressBlankFile>False</SuppressBlankFile>
+          </FormatSpecificOptions>
+          <MultiFile value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Category_Profitabilit.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="1" Connection="Output" />
+      <Destination ToolID="2" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="2" Connection="Output" />
+      <Destination ToolID="3" Connection="Input" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <RunWithE2 value="True" />
+    <DefaultTZ value="Local" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <IsTemplate value="False" />
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>Category_Profitability</Name>
+      <Description />
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="68cc0844-51c0-4da1-a592-207c5bf9e49e" />
+      <Telemetry>
+        <PreviousWorkflowId value="e5e084bd-55e5-4b7d-b434-f3838ef567db" />
+        <OriginWorkflowId value="e5e084bd-55e5-4b7d-b434-f3838ef567db" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Events>
+      <Enabled value="True" />
+    </Events>
+  </Properties>
+</AlteryxDocument>
