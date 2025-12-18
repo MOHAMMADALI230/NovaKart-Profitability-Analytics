@@ -76,8 +76,7 @@ Key Insights
 
 
 Author
-
 Mohammad Ali
-
 Aspiring Data Analyst | Alteryx Core Certified | Tableau
+
 
